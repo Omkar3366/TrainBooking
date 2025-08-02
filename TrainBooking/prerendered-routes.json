@@ -1,0 +1,9 @@
+{
+  "routes": [
+    "/booking",
+    "/home",
+    "/login",
+    "/peymant",
+    "/search"
+  ]
+}
